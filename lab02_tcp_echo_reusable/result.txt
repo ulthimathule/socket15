@@ -1,0 +1,13 @@
+=== терминал сервера ===
+server is listening
+new client accepted ('127.0.0.1', 48776)
+received 12
+received 123123
+received exit
+client left, waiting for next
+=== терминал клиента ===
+message (exit to quit): 12   
+echo 12
+message (exit to quit): 123123
+echo 123123
+message (exit to quit): exit
